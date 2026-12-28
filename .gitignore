@@ -1,0 +1,6 @@
+.local/
+target/
+.env
+.DS_Store
+
+/Ledger-IS210.zip
